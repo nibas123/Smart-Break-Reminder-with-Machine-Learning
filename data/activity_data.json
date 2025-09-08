@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp": 1757324069.4912138,
+    "keystroke_count": 23,
+    "mouse_clicks": 2,
+    "mouse_movements": 384,
+    "idle_time": 0.7099883556365967,
+    "session_duration": 60.025254011154175
+  },
+  {
+    "timestamp": 1757324129.4934793,
+    "keystroke_count": 9,
+    "mouse_clicks": 2,
+    "mouse_movements": 197,
+    "idle_time": 29.08364224433899,
+    "session_duration": 120.0275194644928
+  },
+  {
+    "timestamp": 1757324189.4966855,
+    "keystroke_count": 0,
+    "mouse_clicks": 4,
+    "mouse_movements": 246,
+    "idle_time": 1.18007230758667,
+    "session_duration": 180.03072571754456
+  },
+  {
+    "timestamp": 1757324249.5135012,
+    "keystroke_count": 9,
+    "mouse_clicks": 14,
+    "mouse_movements": 1021,
+    "idle_time": 14.799296855926514,
+    "session_duration": 240.0475413799286
+  },
+  {
+    "timestamp": 1757324309.5193872,
+    "keystroke_count": 0,
+    "mouse_clicks": 0,
+    "mouse_movements": 25,
+    "idle_time": 40.94076657295227,
+    "session_duration": 300.05342745780945
+  },
+  {
+    "timestamp": 1757324369.5257332,
+    "keystroke_count": 0,
+    "mouse_clicks": 0,
+    "mouse_movements": 215,
+    "idle_time": 1.2033185958862305,
+    "session_duration": 360.0597734451294
+  },
+  {
+    "timestamp": 1757324429.5275986,
+    "keystroke_count": 0,
+    "mouse_clicks": 3,
+    "mouse_movements": 229,
+    "idle_time": 15.871408700942993,
+    "session_duration": 420.0616388320923
+  },
+  {
+    "timestamp": 1757324489.5313573,
+    "keystroke_count": 0,
+    "mouse_clicks": 3,
+    "mouse_movements": 512,
+    "idle_time": 0.10927700996398926,
+    "session_duration": 480.0653975009918
+  },
+  {
+    "timestamp": 1757324549.5351083,
+    "keystroke_count": 33,
+    "mouse_clicks": 24,
+    "mouse_movements": 1791,
+    "idle_time": 0.013645648956298828,
+    "session_duration": 540.0691485404968
+  },
+  {
+    "timestamp": 1757324609.5393057,
+    "keystroke_count": 2,
+    "mouse_clicks": 19,
+    "mouse_movements": 1270,
+    "idle_time": 0.08140683174133301,
+    "session_duration": 600.0733458995819
+  }
+]
